@@ -9,10 +9,10 @@ A multi-screen to-do app built with Flutter that supports adding and deleting ta
 - Multi-screen navigation
 
 ## Screenshots
-![Home Screen](screenshots/home_screen.jpg)
-![Add Task](screenshots/add_task.jpg)
-![Validation Error](screenshots/validation_error.jpg)
-![Empty State](screenshots/empty_state.jpg)
+![Home Screen](screenshots/complete_task.jpg.jpeg)
+![Add Task](screenshots/add_task.jpg.jpeg)
+![Add Option](screenshots/add_option_task.jpg.jpeg)
+![Empty State](screenshots/empty_state.jpg.jpeg)
 
 ## How to Run
 1. git clone <repo-url>
